@@ -1,0 +1,32 @@
+﻿
+Zadatak: binary | model: rf | klasa: 2 | trening: 106,645 redova | tezine klasa: balanced
+Osobina: 43
+Vreme treniranja: 11.2 s
+
+Metrike na validacionom skupu:
+  accuracy           0.9540
+  f1                 0.9542
+  weightedPrecision  0.9546
+  weightedRecall     0.9540
+  areaUnderROC       0.9887
+  areaUnderPR        0.9782
+
+klasa                  precision   recall       f1   podrska
+Normal                    0.9736   0.9616   0.9676    18,900
+Attack                    0.9070   0.9348   0.9207     7,563
+
+Najvaznije osobine:
+  tcp_ack                      0.2968
+  tcp_checksum                 0.1508
+  protocol_idx                 0.1073
+  tcp_flags                    0.0982
+  tcp_flags_ack                0.0940
+  tcp_len                      0.0784
+  mqtt_msgtype                 0.0490
+  tcp_seq                      0.0359
+  udp_time_delta               0.0154
+  http_content_length          0.0147
+
+Model sacuvan: hdfs://namenode:9000/models_zagrevanje/binary_rf
+Ukupno vreme: 35.2 s
+Rezultati: /app/results/zagrevanje/train_binary_rf.json

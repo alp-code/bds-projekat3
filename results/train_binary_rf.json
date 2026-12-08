@@ -1,0 +1,98 @@
+{
+  "task": "binary",
+  "model": "rf",
+  "labels": [
+    "Normal",
+    "Attack"
+  ],
+  "train_rows": 1068602,
+  "params": {
+    "num_trees": 20,
+    "max_iter": 50,
+    "max_depth": 12,
+    "max_bins": 128,
+    "class_weight": "balanced",
+    "sample": 1.0,
+    "tuned": false
+  },
+  "metrics": {
+    "accuracy": 0.9579,
+    "f1": 0.958,
+    "weightedPrecision": 0.9584,
+    "weightedRecall": 0.9579,
+    "areaUnderROC": 0.9929,
+    "areaUnderPR": 0.9853
+  },
+  "per_class": {
+    "Normal": {
+      "precision": 0.9766,
+      "recall": 0.9641,
+      "f1": 0.9703,
+      "support": 191246
+    },
+    "Attack": {
+      "precision": 0.9129,
+      "recall": 0.9423,
+      "f1": 0.9274,
+      "support": 76468
+    }
+  },
+  "confusion_matrix": [
+    [
+      184373,
+      6873
+    ],
+    [
+      4411,
+      72057
+    ]
+  ],
+  "feature_importances": {
+    "tcp_ack": 0.2289,
+    "tcp_seq": 0.16997,
+    "protocol_idx": 0.11807,
+    "tcp_checksum": 0.10882,
+    "tcp_len": 0.07954,
+    "tcp_flags_ack": 0.07356,
+    "tcp_flags": 0.05013,
+    "tcp_connection_rst": 0.03123,
+    "tcp_ack_raw": 0.0197,
+    "http_response": 0.01796,
+    "tcp_connection_syn": 0.01375,
+    "udp_time_delta": 0.01212,
+    "mqtt_msgtype": 0.0106,
+    "http_content_length": 0.00974,
+    "mqtt_hdrflags": 0.0089,
+    "http_request_version_idx": 0.00781,
+    "mqtt_len": 0.00768,
+    "http_request_method_idx": 0.00663,
+    "tcp_connection_synack": 0.00511,
+    "icmp_checksum": 0.00453,
+    "tcp_connection_fin": 0.00241,
+    "mqtt_conflags": 0.00215,
+    "mqtt_conack_flags_idx": 0.00204,
+    "mqtt_conflag_cleansess": 0.00199,
+    "mqtt_ver": 0.00122,
+    "mqtt_topic_len": 0.00111,
+    "mqtt_topic_idx": 0.00111,
+    "udp_stream": 0.00078,
+    "mqtt_proto_len": 0.00064,
+    "dns_name_chars": 0.00062,
+    "dns_retransmission": 0.00051,
+    "dns_qry_qu": 0.00034,
+    "dns_qry_name": 0.00031,
+    "mbtcp_unit_id": 2e-05,
+    "http_referer_idx": 2e-05,
+    "mbtcp_len": 1e-05,
+    "arp_opcode": 0.0,
+    "arp_hw_size": 0.0,
+    "icmp_seq_le": 0.0,
+    "dns_retransmit_request": 0.0,
+    "dns_retransmit_request_in": 0.0,
+    "mbtcp_trans_id": 0.0,
+    "mqtt_protoname_idx": 0.0
+  },
+  "fit_seconds": 14.46,
+  "total_seconds": 39.81,
+  "model_path": "hdfs://namenode:9000/models/binary_rf"
+}

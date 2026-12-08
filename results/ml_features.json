@@ -1,0 +1,60 @@
+{
+  "numeric": [
+    "arp_opcode",
+    "arp_hw_size",
+    "icmp_checksum",
+    "icmp_seq_le",
+    "http_content_length",
+    "http_response",
+    "tcp_ack",
+    "tcp_ack_raw",
+    "tcp_checksum",
+    "tcp_connection_fin",
+    "tcp_connection_rst",
+    "tcp_connection_syn",
+    "tcp_connection_synack",
+    "tcp_flags",
+    "tcp_flags_ack",
+    "tcp_len",
+    "tcp_seq",
+    "udp_stream",
+    "udp_time_delta",
+    "dns_qry_name",
+    "dns_qry_qu",
+    "dns_retransmission",
+    "dns_retransmit_request",
+    "dns_retransmit_request_in",
+    "mqtt_conflag_cleansess",
+    "mqtt_conflags",
+    "mqtt_hdrflags",
+    "mqtt_len",
+    "mqtt_msgtype",
+    "mqtt_proto_len",
+    "mqtt_topic_len",
+    "mqtt_ver",
+    "mbtcp_len",
+    "mbtcp_trans_id",
+    "mbtcp_unit_id"
+  ],
+  "categorical": [
+    "protocol",
+    "http_request_method",
+    "http_referer",
+    "http_request_version",
+    "dns_qry_name_len",
+    "mqtt_conack_flags",
+    "mqtt_protoname",
+    "mqtt_topic"
+  ],
+  "meta": [
+    "frame_time",
+    "hour",
+    "time_of_day_sec",
+    "ip_src_host",
+    "ip_dst_host"
+  ],
+  "labels": [
+    "Attack_label",
+    "Attack_type"
+  ]
+}

@@ -1,0 +1,19 @@
+﻿
+Model: binary_gbt | filteri: (nema)
+Klasifikovano paketa: 573,392  (10.2 s)
+
+Metrike na testnom (holdout) skupu:
+  accuracy           0.9611
+  f1                 0.9613
+  weightedPrecision  0.9618
+  weightedRecall     0.9611
+  areaUnderROC       0.9942
+  macroF1            0.9529
+
+klasa                  precision   recall       f1   podrska
+Normal                    0.9798   0.9654   0.9726   409,554
+Attack                    0.9166   0.9503   0.9332   163,838
+
+Predikcije (HDFS): hdfs://namenode:9000/bench/predictions/binary_gbt_bench
+Rezultati: /app/results/bench/predict_binary_gbt_bench.json, /app/results/bench/predict_binary_gbt_bench_agg.csv, /app/results/bench/predict_binary_gbt_bench_sample.csv
+Ukupno vreme: 31.0 s

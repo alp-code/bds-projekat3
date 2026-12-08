@@ -1,0 +1,48 @@
+{
+  "model": "binary_gbt",
+  "task": "binary",
+  "tag": "mreza_192_168_0",
+  "filters": [
+    "mreza 192.168.0.*"
+  ],
+  "rows": 492462,
+  "metrics": {
+    "accuracy": 0.9548,
+    "f1": 0.955,
+    "weightedPrecision": 0.9555,
+    "weightedRecall": 0.9548,
+    "areaUnderROC": 0.9928,
+    "macroF1": 0.9495
+  },
+  "per_class": {
+    "Normal": {
+      "precision": 0.9748,
+      "recall": 0.957,
+      "f1": 0.9658,
+      "support": 328758
+    },
+    "Attack": {
+      "precision": 0.9168,
+      "recall": 0.9503,
+      "f1": 0.9332,
+      "support": 163704
+    }
+  },
+  "labels": [
+    "Normal",
+    "Attack"
+  ],
+  "confusion_matrix": [
+    [
+      314635,
+      14123
+    ],
+    [
+      8134,
+      155570
+    ]
+  ],
+  "predict_seconds": 6.92,
+  "total_seconds": 21.89,
+  "hdfs_predictions": "hdfs://namenode:9000/results/predictions/binary_gbt_mreza_192_168_0"
+}

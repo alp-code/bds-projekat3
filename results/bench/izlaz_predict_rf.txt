@@ -1,0 +1,19 @@
+﻿
+Model: binary_rf | filteri: (nema)
+Klasifikovano paketa: 573,392  (10.0 s)
+
+Metrike na testnom (holdout) skupu:
+  accuracy           0.9587
+  f1                 0.9589
+  weightedPrecision  0.9592
+  weightedRecall     0.9587
+  areaUnderROC       0.9930
+  macroF1            0.9498
+
+klasa                  precision   recall       f1   podrska
+Normal                    0.9767   0.9652   0.9709   409,554
+Attack                    0.9155   0.9425   0.9288   163,838
+
+Predikcije (HDFS): hdfs://namenode:9000/bench/predictions/binary_rf_bench
+Rezultati: /app/results/bench/predict_binary_rf_bench.json, /app/results/bench/predict_binary_rf_bench_agg.csv, /app/results/bench/predict_binary_rf_bench_sample.csv
+Ukupno vreme: 32.2 s

@@ -1,0 +1,46 @@
+{
+  "model": "binary_rf",
+  "task": "binary",
+  "tag": "sve",
+  "filters": [],
+  "rows": 573392,
+  "metrics": {
+    "accuracy": 0.9587,
+    "f1": 0.9589,
+    "weightedPrecision": 0.9592,
+    "weightedRecall": 0.9587,
+    "areaUnderROC": 0.993,
+    "macroF1": 0.9498
+  },
+  "per_class": {
+    "Normal": {
+      "precision": 0.9767,
+      "recall": 0.9652,
+      "f1": 0.9709,
+      "support": 409554
+    },
+    "Attack": {
+      "precision": 0.9155,
+      "recall": 0.9425,
+      "f1": 0.9288,
+      "support": 163838
+    }
+  },
+  "labels": [
+    "Normal",
+    "Attack"
+  ],
+  "confusion_matrix": [
+    [
+      395294,
+      14260
+    ],
+    [
+      9416,
+      154422
+    ]
+  ],
+  "predict_seconds": 5.83,
+  "total_seconds": 19.85,
+  "hdfs_predictions": "hdfs://namenode:9000/results/predictions/binary_rf_sve"
+}

@@ -1,0 +1,98 @@
+{
+  "task": "binary",
+  "model": "gbt",
+  "labels": [
+    "Normal",
+    "Attack"
+  ],
+  "train_rows": 1068602,
+  "params": {
+    "num_trees": 50,
+    "max_iter": 50,
+    "max_depth": 6,
+    "max_bins": 128,
+    "class_weight": "balanced",
+    "sample": 1.0,
+    "tuned": false
+  },
+  "metrics": {
+    "accuracy": 0.9602,
+    "f1": 0.9604,
+    "weightedPrecision": 0.9609,
+    "weightedRecall": 0.9602,
+    "areaUnderROC": 0.9941,
+    "areaUnderPR": 0.9881
+  },
+  "per_class": {
+    "Normal": {
+      "precision": 0.9797,
+      "recall": 0.9643,
+      "f1": 0.9719,
+      "support": 191246
+    },
+    "Attack": {
+      "precision": 0.9141,
+      "recall": 0.9499,
+      "f1": 0.9317,
+      "support": 76468
+    }
+  },
+  "confusion_matrix": [
+    [
+      184421,
+      6825
+    ],
+    [
+      3829,
+      72639
+    ]
+  ],
+  "feature_importances": {
+    "tcp_seq": 0.31139,
+    "tcp_ack": 0.22824,
+    "protocol_idx": 0.22213,
+    "tcp_flags": 0.154,
+    "tcp_len": 0.03772,
+    "tcp_connection_rst": 0.01553,
+    "tcp_connection_fin": 0.01162,
+    "tcp_flags_ack": 0.00656,
+    "tcp_connection_syn": 0.00621,
+    "tcp_ack_raw": 0.00283,
+    "udp_stream": 0.00236,
+    "udp_time_delta": 0.00085,
+    "tcp_checksum": 0.00023,
+    "dns_qry_name": 0.00011,
+    "mqtt_conack_flags_idx": 9e-05,
+    "dns_retransmission": 5e-05,
+    "mbtcp_unit_id": 5e-05,
+    "dns_qry_qu": 3e-05,
+    "http_request_version_idx": 2e-05,
+    "arp_opcode": 0.0,
+    "arp_hw_size": 0.0,
+    "icmp_checksum": 0.0,
+    "icmp_seq_le": 0.0,
+    "http_content_length": 0.0,
+    "http_response": 0.0,
+    "tcp_connection_synack": 0.0,
+    "dns_retransmit_request": 0.0,
+    "dns_retransmit_request_in": 0.0,
+    "mqtt_conflag_cleansess": 0.0,
+    "mqtt_conflags": 0.0,
+    "mqtt_hdrflags": 0.0,
+    "mqtt_len": 0.0,
+    "mqtt_msgtype": 0.0,
+    "mqtt_proto_len": 0.0,
+    "mqtt_topic_len": 0.0,
+    "mqtt_ver": 0.0,
+    "mbtcp_len": 0.0,
+    "mbtcp_trans_id": 0.0,
+    "dns_name_chars": 0.0,
+    "http_request_method_idx": 0.0,
+    "http_referer_idx": 0.0,
+    "mqtt_protoname_idx": 0.0,
+    "mqtt_topic_idx": 0.0
+  },
+  "fit_seconds": 108.19,
+  "total_seconds": 129.64,
+  "model_path": "hdfs://namenode:9000/models_bench/binary_gbt"
+}

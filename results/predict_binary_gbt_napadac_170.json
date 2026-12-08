@@ -1,0 +1,47 @@
+{
+  "model": "binary_gbt",
+  "task": "binary",
+  "tag": "napadac_170",
+  "filters": [
+    "ip_src_host = 192.168.0.170"
+  ],
+  "rows": 48930,
+  "metrics": {
+    "accuracy": 0.9193,
+    "f1": 0.9579,
+    "weightedPrecision": 1.0,
+    "weightedRecall": 0.9193,
+    "macroF1": 0.9579
+  },
+  "per_class": {
+    "Normal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "Attack": {
+      "precision": 1.0,
+      "recall": 0.9193,
+      "f1": 0.9579,
+      "support": 48930
+    }
+  },
+  "labels": [
+    "Normal",
+    "Attack"
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      0
+    ],
+    [
+      3949,
+      44981
+    ]
+  ],
+  "predict_seconds": 3.91,
+  "total_seconds": 16.22,
+  "hdfs_predictions": "hdfs://namenode:9000/results/predictions/binary_gbt_napadac_170"
+}

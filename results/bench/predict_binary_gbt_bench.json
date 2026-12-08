@@ -1,0 +1,46 @@
+{
+  "model": "binary_gbt",
+  "task": "binary",
+  "tag": "bench",
+  "filters": [],
+  "rows": 573392,
+  "metrics": {
+    "accuracy": 0.9611,
+    "f1": 0.9613,
+    "weightedPrecision": 0.9618,
+    "weightedRecall": 0.9611,
+    "areaUnderROC": 0.9942,
+    "macroF1": 0.9529
+  },
+  "per_class": {
+    "Normal": {
+      "precision": 0.9798,
+      "recall": 0.9654,
+      "f1": 0.9726,
+      "support": 409554
+    },
+    "Attack": {
+      "precision": 0.9166,
+      "recall": 0.9503,
+      "f1": 0.9332,
+      "support": 163838
+    }
+  },
+  "labels": [
+    "Normal",
+    "Attack"
+  ],
+  "confusion_matrix": [
+    [
+      395396,
+      14158
+    ],
+    [
+      8135,
+      155703
+    ]
+  ],
+  "predict_seconds": 10.22,
+  "total_seconds": 31.03,
+  "hdfs_predictions": "hdfs://namenode:9000/bench/predictions/binary_gbt_bench"
+}

@@ -1,0 +1,18 @@
+name: bds-p3
+
+services:
+  ml:
+    build:
+      context: .
+      dockerfile: app/Dockerfile
+    image: bds-p3-ml
+    volumes:
+      - ./src:/app/src          # izmene koda vaze odmah, bez ponovnog build-a
+      - ./results:/app/results  # rezultati ostaju na Windowsu
+    networks:
+      - bigdata
+
+networks:
+  bigdata:
+    external: true              # mreza vec postoji - napravio ju je klaster iz projekat1
+    name: bds-p1_bigdata

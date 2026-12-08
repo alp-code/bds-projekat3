@@ -1,0 +1,65 @@
+{
+  "rows_before_dedup": 2219201,
+  "rows_after_dedup": 1909708,
+  "numeric_features": 35,
+  "categorical_features": 8,
+  "constant_dropped": [
+    "dns_qry_type",
+    "http_tls_port",
+    "icmp_unused",
+    "mqtt_msg_decoded_as"
+  ],
+  "excluded_numeric": [
+    "icmp_transmit_timestamp",
+    "second",
+    "tcp_dstport",
+    "tcp_srcport",
+    "time_of_day_sec",
+    "udp_port"
+  ],
+  "categorical_cardinality": {
+    "protocol": 8,
+    "http_request_method": 8,
+    "http_referer": 4,
+    "http_request_version": 12,
+    "dns_qry_name_len": 11543,
+    "mqtt_conack_flags": 75,
+    "mqtt_protoname": 2,
+    "mqtt_topic": 2
+  },
+  "train_counts": {
+    "Password": 35092,
+    "DDoS_HTTP": 33927,
+    "DDoS_TCP": 35053,
+    "Port_Scanning": 13994,
+    "Normal": 954444,
+    "Vulnerability_scanner": 34923,
+    "DDoS_UDP": 85235,
+    "Ransomware": 6763,
+    "Backdoor": 16748,
+    "Fingerprinting": 603,
+    "MITM": 271,
+    "SQL_injection": 35389,
+    "XSS": 10350,
+    "Uploading": 25916,
+    "DDoS_ICMP": 47608
+  },
+  "holdout_counts": {
+    "Password": 14841,
+    "DDoS_HTTP": 14617,
+    "DDoS_TCP": 15009,
+    "Port_Scanning": 5983,
+    "Normal": 409554,
+    "Vulnerability_scanner": 15103,
+    "DDoS_UDP": 36332,
+    "Ransomware": 2926,
+    "Backdoor": 7278,
+    "Fingerprinting": 250,
+    "MITM": 124,
+    "SQL_injection": 15437,
+    "XSS": 4716,
+    "Uploading": 10891,
+    "DDoS_ICMP": 20331
+  },
+  "seconds": 35.19
+}

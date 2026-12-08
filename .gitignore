@@ -1,0 +1,11 @@
+# dataset i veliki fajlovi (ne idu na GitHub)
+*.csv
+*.parquet
+data/
+# ... ali rezultati iz results/ idu (zahtev PDF-a: rezultati u csv/json)
+!results/*.csv
+!results/**/*.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
